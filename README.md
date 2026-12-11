@@ -4,13 +4,13 @@ A collection of practical data analysis, SQL, PostgreSQL, Python and dashboard p
 
 ## Featured projects
 
-### [Retail Sales Analysis — PostgreSQL & SQL](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis)
+### [Retail Sales Analysis — PostgreSQL & SQL](https://github.com/SiyaKupiso/Retail-Sales-Analysis-PostgreSQL)
 
 A retail transaction analysis project using PostgreSQL as the relational database management system and SQL for data preparation, cleaning, exploration and business analysis. The workflow includes CSV staging and import, data-quality checks, constraints, revenue analysis, customer analysis and time-based sales trends.
 
-- [Project repository and documentation](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis)
-- [PostgreSQL analysis script](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis/blob/main/analysis.sql)
-- [Retail sales dataset](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis/blob/main/data/retail_sales.csv)
+- [Project repository and documentation](https://github.com/SiyaKupiso/Retail-Sales-Analysis-PostgreSQL)
+- [PostgreSQL analysis script](https://github.com/SiyaKupiso/Retail-Sales-Analysis-PostgreSQL/blob/main/analysis.sql)
+- [Retail sales dataset](https://github.com/SiyaKupiso/Retail-Sales-Analysis-PostgreSQL/blob/main/data/retail_sales.csv)
 
 ### [Chicago SQL Data Analysis](./Chicago-SQL-Data-Analysis/)
 
