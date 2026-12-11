@@ -1,15 +1,16 @@
 # Data Analytics Portfolio
 
-A collection of practical data analysis, SQL, Python and dashboard projects by Siyabonga Kupiso.
+A collection of practical data analysis, SQL, PostgreSQL, Python and dashboard projects by Siyabonga Kupiso.
 
 ## Featured projects
 
-### [Automobile Sales Analytics Dashboard](./Automobile-Sales-Analytics-Dashboard/)
+### [Retail Sales Analysis — PostgreSQL & SQL](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis)
 
-An interactive Dash application for exploring historical automobile sales by year and during recession periods. It demonstrates Pandas data preparation, grouped analysis, Plotly visualisations and Dash callbacks.
+A retail transaction analysis project using PostgreSQL as the relational database management system and SQL for data preparation, cleaning, exploration and business analysis. The workflow includes CSV staging and import, data-quality checks, constraints, revenue analysis, customer analysis and time-based sales trends.
 
-- [Project documentation](./Automobile-Sales-Analytics-Dashboard/README.md)
-- [Dashboard application](./Automobile-Sales-Analytics-Dashboard/app.py)
+- [Project repository and documentation](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis)
+- [PostgreSQL analysis script](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis/blob/main/analysis.sql)
+- [Retail sales dataset](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis/blob/main/data/retail_sales.csv)
 
 ### [Chicago SQL Data Analysis](./Chicago-SQL-Data-Analysis/)
 
@@ -26,13 +27,16 @@ A Python data-analysis and regression project exploring historical house-sale pr
 - [Project documentation](./House-Sales-King-County-Analysis/README.md)
 - [Reproducible analysis script](./House-Sales-King-County-Analysis/analysis.py)
 
-## Other repositories
+### [Automobile Sales Analytics Dashboard](./Automobile-Sales-Analytics-Dashboard/)
 
-- [Retail Sales Analysis — SQL](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis)
+An interactive Dash application for exploring historical automobile sales by year and during recession periods. It demonstrates Pandas data preparation, grouped analysis, Plotly visualisations and Dash callbacks.
+
+- [Project documentation](./Automobile-Sales-Analytics-Dashboard/README.md)
+- [Dashboard application](./Automobile-Sales-Analytics-Dashboard/app.py)
 
 ## About
 
-I am developing practical skills in SQL, Python, data analysis and business intelligence, supported by formal systems development studies and data analytics coursework.
+I am developing practical skills in SQL, PostgreSQL, Python, data analysis and business intelligence, supported by formal systems development studies and data analytics coursework.
 
 ## Connect
 
