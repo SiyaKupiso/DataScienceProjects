@@ -74,7 +74,7 @@ Correlation describes association, not causation. The notebook's waterfront boxp
 ## Important modelling limitations
 
 - **Imputation before splitting:** the submitted notebook fills missing values before the train/test split. This allows information from the eventual test set to influence preprocessing. For a production-quality evaluation, imputation should be fitted on training data only, ideally inside a scikit-learn Pipeline.
-- **In-sample versus test scores:** the first three model scores are in-sample. They should not be compared directly with the two held-out test scores as if they measured the same thing.
+- **In-sample versus test scores:** the first four model scores are in-sample. They should not be compared directly with the two held-out test scores as if they measured the same thing.
 - **Feature engineering and validation:** the notebook does not report cross-validation results, residual diagnostics or a systematic search over Ridge regularisation strengths.
 - **Historical scope:** these records represent a historical period and should not be used as current house-price estimates.
 - **Prediction is not valuation advice:** model outputs from this coursework exercise are not professional property valuations.
