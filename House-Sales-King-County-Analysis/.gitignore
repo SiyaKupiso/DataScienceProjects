@@ -1,0 +1,18 @@
+# Downloaded source data and generated database/files
+housing.csv
+kc_house_data_NaN.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated chart outputs
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
