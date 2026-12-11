@@ -2,7 +2,7 @@
 
 A collection of practical data analysis, SQL, Python and dashboard projects by Siyabonga Kupiso.
 
-## Featured project
+## Featured projects
 
 ### [Automobile Sales Analytics Dashboard](./Automobile-Sales-Analytics-Dashboard/)
 
@@ -10,7 +10,14 @@ An interactive Dash application for exploring historical automobile sales by yea
 
 - [Project documentation](./Automobile-Sales-Analytics-Dashboard/README.md)
 - [Dashboard application](./Automobile-Sales-Analytics-Dashboard/app.py)
-- [Dependencies](./Automobile-Sales-Analytics-Dashboard/requirements.txt)
+
+### [Chicago SQL Data Analysis](./Chicago-SQL-Data-Analysis/)
+
+A SQLite project analysing Chicago socioeconomic indicators, public-school performance and crime records across three relational datasets. It demonstrates data loading, filtering, aggregation, grouping and subqueries.
+
+- [Project documentation](./Chicago-SQL-Data-Analysis/README.md)
+- [SQL analysis queries](./Chicago-SQL-Data-Analysis/analysis.sql)
+- [Database loader](./Chicago-SQL-Data-Analysis/load_data.py)
 
 ## Other repositories
 
