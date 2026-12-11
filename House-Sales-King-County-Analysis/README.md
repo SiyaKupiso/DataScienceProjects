@@ -47,7 +47,7 @@ The source notebook describes the sales period as May 2014 to May 2015. The cour
 
 ## Results recorded in the submitted course notebook
 
-The values below are transcribed from the executed notebook outputs. The first three R-squared values were calculated on the same full dataset used to fit each model; they are **training/in-sample scores**, not held-out test performance.
+The values below are transcribed from the executed notebook outputs. The first four R-squared values were calculated on the same full dataset used to fit each model; they are **training/in-sample scores**, not held-out test performance. Only the final two Ridge regression results were evaluated on the held-out test set.
 
 | Model / analysis | Recorded result |
 |---|---:|
