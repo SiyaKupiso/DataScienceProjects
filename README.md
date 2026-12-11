@@ -19,6 +19,13 @@ A SQLite project analysing Chicago socioeconomic indicators, public-school perfo
 - [SQL analysis queries](./Chicago-SQL-Data-Analysis/analysis.sql)
 - [Database loader](./Chicago-SQL-Data-Analysis/load_data.py)
 
+### [House Sales in King County, USA](./House-Sales-King-County-Analysis/)
+
+A Python data-analysis and regression project exploring historical house-sale prices through data cleaning, exploratory analysis, feature correlations, linear regression, polynomial features and Ridge regression.
+
+- [Project documentation](./House-Sales-King-County-Analysis/README.md)
+- [Reproducible analysis script](./House-Sales-King-County-Analysis/analysis.py)
+
 ## Other repositories
 
 - [Retail Sales Analysis — SQL](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis)
