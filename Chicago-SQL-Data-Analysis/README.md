@@ -63,7 +63,7 @@ The figures below are transcribed from the executed outputs in the original note
 | Question | Result recorded |
 |---|---|
 | Crime records | 533 |
-| Community areas with per-capita income below $11,000 | West Garfield Park (26), South Lawndale (30), Fuller Park (37), Riverdale (54) |
+| Community areas with per-capita income below $11,000 | West Garfield Park (Community Area 26), South Lawndale (Community Area 30), Fuller Park (Community Area 37), Riverdale (Community Area 54) |
 | Records with descriptions mentioning minors | 2 case records |
 | Child-related kidnapping record | Case HN144152 |
 | Distinct crime types at school locations | Battery; Criminal Damage; Narcotics; Assault; Criminal Trespass; Public Peace Violation |
@@ -71,11 +71,11 @@ The figures below are transcribed from the executed outputs in the original note
 | Average safety score — high schools (HS) | 49.62 |
 | Average safety score — middle schools (MS) | 48.00 |
 | Five highest poverty percentages | Riverdale (56.5%), Fuller Park (51.2%), Englewood (46.6%), North Lawndale (43.1%), East Garfield Park (42.4%) |
-| Community area with most crime records | Area 25 — 43 records |
+| Community area with most crime records | Austin (Community Area 25) — 43 crime records |
 | Highest hardship index | Riverdale |
-| Community area name with most crime records | Austin |
+| Community area name with most crime records | Austin (Community Area 25) |
 
-These are results from the specific historical, course-provided dataset, not current Chicago statistics.
+The numbers in parentheses in the low-income results are **community-area identifiers**, not income values or rankings. The crime query's Area 25 is the identifier for **Austin**; the corresponding name lookup confirms that the community area with the highest recorded count in this prepared dataset is Austin, with 43 records. These are results from the specific historical, course-provided dataset, not current Chicago statistics.
 
 ## Interpretation and limitations
 
@@ -83,7 +83,7 @@ These are results from the specific historical, course-provided dataset, not cur
 - The socioeconomic data and school report cards refer to historical reporting periods. Comparisons across the tables are descriptive and do not establish causation.
 - The original question about minors is answered using a text match on the DESCRIPTION field. This identifies descriptions containing the word “MINOR”; it is not a comprehensive legal classification of every incident involving a person under 18.
 - The child-related kidnapping query is narrowed to kidnapping records whose description contains “CHILD”.
-- Area-level crime-record counts are based on rows with a community-area number in the prepared crime table.
+- Area-level crime-record counts are based on rows with a non-NULL community-area number in the prepared crime table. The count is a count of records in this extract, not a rate adjusted for population, and it should not be used to compare current neighbourhood safety.
 
 ## Data sources
 
